@@ -1,11 +1,11 @@
-# Novix Mac backup
+# Novix: homepage and browsing proxy
 
-This private repository contains the December 22, 2026 backup as normal Git files.
+Slim Novix build with the original homepage, wallpaper, browsing UI, and Scramjet/Wisp. The packaged games, game catalog, chat service and private deployment/test files are not part of this build. The full repository snapshot remains in Git history; this update does not rewrite history or change visibility.
 
-- mac-preview: current Mac preview (3,048 files)
-- source: original Mac project (3,004 files)
-- wisp-staging: staging and deployment files (3,088 files)
+## Run locally
 
-Clone or download the main branch to restore the source. The backup includes source, tests, lockfiles, assets, and bundled games. Credentials, chat databases, user uploads, generated dependencies, logs, and unreviewed archives are excluded. The originals were not changed and nothing here is deployed.
+Use Node 24+. Install the root dependencies with `npm ci --omit=dev`, then run the same command inside `engine`. From the root, run `npm start` and open http://127.0.0.1:18976. The app listens on loopback only.
 
-Reinstall Node dependencies from the lockfiles. Configure deployment secrets separately. SHA256SUMS.txt records the checksum of the separate local Mac archive, not of GitHub’s Download ZIP.
+## Hosting
+
+This is a Node application, not a GitHub Pages or Cloudflare static upload. On an authorized host, use separate HTTPS shell and isolated content sites (distinct registrable domains), with wildcard HTTPS for the content site, secure WebSockets and private backend ports. See the templates in vps/. Do not bypass the origin and session checks or expose a Mac or open relay.
