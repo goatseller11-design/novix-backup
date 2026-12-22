@@ -1,0 +1,105 @@
+{
+  "gn-116/Build/bike.data.unityweb": {
+    "contentEncoding": "br"
+  },
+  "gn-116/Build/bike.framework.js.unityweb": {
+    "contentType": "text/javascript",
+    "contentEncoding": "br"
+  },
+  "gn-116/Build/bike.wasm.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "br"
+  },
+  "gn-118/Build/BuildNewgrounds.asm.code.unityweb": {
+    "contentType": "text/javascript",
+    "contentEncoding": "gzip"
+  },
+  "gn-118/Build/BuildNewgrounds.asm.framework.unityweb": {
+    "contentType": "text/javascript",
+    "contentEncoding": "gzip"
+  },
+  "gn-118/Build/BuildNewgrounds.asm.memory.unityweb": {
+    "contentEncoding": "gzip"
+  },
+  "gn-118/Build/BuildNewgrounds.data.unityweb": {
+    "contentEncoding": "gzip"
+  },
+  "gn-120/Build/Frenzy_WebGL.data.unityweb": {
+    "contentEncoding": "br"
+  },
+  "gn-120/Build/Frenzy_WebGL.framework.js.unityweb": {
+    "contentType": "text/javascript",
+    "contentEncoding": "br"
+  },
+  "gn-120/Build/Frenzy_WebGL.wasm.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "br"
+  },
+  "gn-186/Build/0be3c3ee7115b26e1ae28e643afdf1f2.js.unityweb": {
+    "contentType": "text/javascript"
+  },
+  "gn-186/Build/6697b6deba8b617c67b69c55dcd07cb1.data.unityweb": {
+    "contentEncoding": "br"
+  },
+  "gn-186/Build/b3397c29f6878557c1c614cbf9e196ea.wasm.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "br"
+  },
+  "gn-199/Build/TimeGD.data.unityweb": {
+    "contentEncoding": "br"
+  },
+  "gn-199/Build/TimeGD.framework.js.unityweb": {
+    "contentType": "text/javascript"
+  },
+  "gn-199/Build/TimeGD.wasm.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "br"
+  },
+  "gn-200/Build/TimeShooter2_GD.data.unityweb": {
+    "contentEncoding": "br"
+  },
+  "gn-200/Build/TimeShooter2_GD.framework.js.unityweb": {
+    "contentType": "text/javascript"
+  },
+  "gn-200/Build/TimeShooter2_GD.wasm.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "br"
+  },
+  "gn-346/Release/WebGL.datagz": {
+    "contentEncoding": "gzip"
+  },
+  "gn-346/Release/WebGL.jsgz": {
+    "contentType": "text/javascript",
+    "contentEncoding": "gzip"
+  },
+  "gn-346/Release/WebGL.memgz": {
+    "contentEncoding": "gzip"
+  },
+  "gn-346/Release/WebGL.js": {
+    "contentType": "text/javascript",
+    "contentEncoding": "gzip"
+  },
+  "gn-346/Release/WebGL.data": {
+    "contentEncoding": "gzip"
+  },
+  "gn-346/Release/WebGL.mem": {
+    "contentEncoding": "gzip"
+  },
+  "local-slope/Build/slope_27Sept.data.unityweb": {
+    "contentEncoding": "gzip"
+  },
+  "local-slope/Build/slope_27Sept.wasm.code.unityweb": {
+    "contentType": "application/wasm",
+    "contentEncoding": "gzip"
+  },
+  "local-slope/Build/slope_27Sept.wasm.framework.unityweb": {
+    "contentType": "text/javascript",
+    "contentEncoding": "gzip"
+  },
+  "gn-122/Build/yandexBrotli.framework.js.unityweb": {
+    "contentType": "text/javascript"
+  },
+  "gn-122/Build/yandexBrotli.wasm.unityweb": {
+    "contentType": "application/wasm"
+  }
+}

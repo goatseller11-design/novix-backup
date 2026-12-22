@@ -1,0 +1,13 @@
+# Novix private upstream reference — local trial
+
+This is a separate, single-user, loopback-only trial derived from the supplied ZIP. It is NOT Novix production, a public proxy, or a validated playback fix. No SSH or VPS changes are made. The original Scramjet 2.1.0 archive is unchanged; controller 0.1.0 and libcurl 2.0.6 are retained. Wisp 0.5.4 and Playwright Core 1.56.1 were added as pinned dependencies. Upstream code and license: https://github.com/MercuryWorkshop/scramjet (AGPL-3.0-only); relay: https://github.com/MercuryWorkshop/wisp-js (LGPL-3.0). Review corresponding-source obligations before any distribution or hosted release.
+
+## Start on Mac
+Extract the ZIP into its own folder, then double-click `Start-Novix.command` or run `bash Start-Novix.command` from that folder. Requires normal npm registry access, Node, curl and installed Google Chrome. If Chrome is not in Applications, set CHROME_PATH to the actual Chrome executable before launching. No browser installation or OS security setting is changed. The script installs dependencies, runs local tests, starts the preview, attempts the browser comparison and opens the manual test page. Keep Terminal open. Browser results are written to `browser-results.json` in this folder. Stop with Control-C.
+
+Preview: http://127.0.0.1:18975/
+
+The relay allows only listed test domain families over TCP 443, not private/loopback addresses, UDP or direct IP targets. It checks the exact loopback Host and Origin and caps connections. These are intended restrictions, not a verified SSRF defense: live relay rejection tests are outstanding. Do not enter personal credentials, expose this listener, or use it to evade network or provider restrictions. The reference uses client-side TLS; production broker protections are not equivalent. A different host, port, or public exposure requires a separate security review.
+
+## Validation limits
+Only syntax, supplied WASM compilation, and local policy unit tests were verified in the authoring environment. npm registry DNS failed there, so the pinned Wisp and controller installation, actual exported API and asset files, live relay, and browser behavior remain unverified. The startup script fails rather than silently removing unsupported policy options. The automation measures playback progress, decoded audio/video counters, and media API pause/resume/seek. It does not prove actual speaker output, content identity (including ads), fullscreen, Safari compatibility, public access, or capacity. A passing measurement is not a release pass. Consent/challenge pages are reported as blockers, not bypassed. The local comparison does not replicate VPS egress; a separate authorized same-VPS comparison is required.

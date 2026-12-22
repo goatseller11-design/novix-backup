@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+
+<html>
+	<head><script>(()=>{function make(){const data=Object.create(null);return {getItem(k){return Object.hasOwn(data,String(k))?data[String(k)]:null},setItem(k,v){k=String(k);v=String(v);if(['__proto__','constructor','prototype'].includes(k)||k.length>100||v.length>32768)throw new DOMException('Test storage limit','QuotaExceededError');const next={...data,[k]:v};if(Object.keys(next).length>64||JSON.stringify(next).length>65536)throw new DOMException('Test storage limit','QuotaExceededError');data[k]=v},removeItem(k){delete data[String(k)]},clear(){for(const k of Object.keys(data))delete data[k]},key(i){return Object.keys(data)[i]??null},get length(){return Object.keys(data).length}}}Object.defineProperty(window,'localStorage',{value:make()});Object.defineProperty(window,'sessionStorage',{value:make()});})();</script><script src="http://poxey-game-123.localhost:10123/diagnostics.js" data-parent="http://localhost:8801"></script>
+		<base href="http://poxey-game-123.localhost:10123/">
+		
+		<meta name="robots" content="noindex, nofollow">
+		<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+	</head>
+	<body>
+		<canvas id="screen"></canvas>
+		<div id="ui"></div>
+		<div id="transition-layer"></div>
+
+		<script type="module" src="main.bundle.js" defer></script>
+</body>
+</html>

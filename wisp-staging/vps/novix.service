@@ -1,0 +1,34 @@
+[Unit]
+Description=Novix web interface, Chat and isolated web sessions
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=novix
+Group=novix
+WorkingDirectory=/opt/novix/current
+ExecStart=/usr/bin/node /opt/novix/current/server.mjs
+EnvironmentFile=/etc/novix/novix.env
+StateDirectory=novix-private
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=4
+LimitNOFILE=16384
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

@@ -1,7 +1,11 @@
 # Novix Mac backup
 
-9,140 files across three Mac snapshots. Download the archive from the [private backup release](../../releases/tag/mac-backup-2026-12-22).
+This private repository contains the December 22, 2026 backup as normal Git files.
 
-SHA-256: `2e6833cce8aac090fe4d881e726cf521ef4488b051adb53ab9a05484299e7177`
+- mac-preview: current Mac preview (3,048 files)
+- source: original Mac project (3,004 files)
+- wisp-staging: staging and deployment files (3,088 files)
 
-Verify with `shasum -a 256 novix-2026-12-22.tar.gz` and extract with `tar -xzf novix-2026-12-22.tar.gz`. Private chat data, secrets, and generated dependencies are excluded. Original files are unchanged.
+Clone or download the main branch to restore the source. The backup includes source, tests, lockfiles, assets, and bundled games. Credentials, chat databases, user uploads, generated dependencies, logs, and unreviewed archives are excluded. The originals were not changed and nothing here is deployed.
+
+Reinstall Node dependencies from the lockfiles. Configure deployment secrets separately. SHA256SUMS.txt records the checksum of the separate local Mac archive, not of GitHub’s Download ZIP.

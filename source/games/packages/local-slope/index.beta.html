@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<script>
+  if (window.parent !== window.self) window.parent.postMessage("bonk", "*");
+  window.addEventListener("DOMContentLoaded", function () {
+    document.body.style.margin = "0";
+    document.body.style.height = "100vh";
+    document.body.style.overflow = "hidden";
+  });
+</script>
+<html lang="en-us">
+  <head><base href="http://poxey-game-slope.localhost:12001/"><script src="/diagnostics.js"></script><style>html,body{margin:0;width:100%;height:100%;overflow:hidden}.webgl-content{position:fixed;inset:0;width:100%;height:100%;transform:none;-webkit-transform:none}#gameContainer{width:100%!important;height:100%!important}#gameContainer canvas{display:block}</style>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Slope</title>
+    <link href="shared/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="TemplateData56/style.css" />
+    <script src="TemplateData56/UnityProgress.js"></script>
+    <link rel="shortcut icon" href="slope4.jpeg" />
+    <link rel="icon" href="slope4.jpeg" />
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var gameInstance = UnityLoader.instantiate("gameContainer", "Build/slope_27Sept.json", {
+        onProgress: UnityProgress,
+        Module: {
+          onRuntimeInitialized: function () {
+            UnityProgress(gameInstance, "complete");
+          },
+        },
+      });
+    </script>
+    
+    <script src="shared/lib.js" type="text/javascript"></script>
+    <script src="shared/gamebreak/gamebreak.js" type="text/javascript"></script>
+  </head>
+  <body>
+    <div class="webgl-content">
+      <div id="gameContainer" style="width: 100vw; height: 100vh;"></div>
+    </div>
+    <script type="application/javascript" src="poxey-main.local.js"></script>
+  </body>
+</html>

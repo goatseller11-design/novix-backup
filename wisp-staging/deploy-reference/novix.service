@@ -1,0 +1,25 @@
+[Unit]
+Description=Novix private browser preview
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=novix
+Group=novix
+WorkingDirectory=/opt/novix
+ExecStart=/usr/local/bin/node /opt/novix/server.mjs
+Environment=NODE_ENV=production
+Environment=NOVIX_PRIVATE_INGRESS=1
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+UMask=0077
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

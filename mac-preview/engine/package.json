@@ -1,0 +1,19 @@
+{
+  "name": "novix-private-upstream-reference",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node test-browser.mjs"
+  },
+  "dependencies": {
+    "@mercuryworkshop/scramjet": "file:mercuryworkshop-scramjet-2.1.0.tgz",
+    "@mercuryworkshop/scramjet-controller": "0.1.0",
+    "@mercuryworkshop/libcurl-transport": "2.0.6",
+    "@mercuryworkshop/wisp-js": "0.5.4"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}
